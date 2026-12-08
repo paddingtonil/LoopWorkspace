@@ -1,9 +1,9 @@
 [submodule "Loop"]
 	path = Loop
-	url = https://github.com/LoopKit/Loop.git
+	url = https://github.com/paddingtonil/Loop.git
 [submodule "LoopKit"]
 	path = LoopKit
-	url = https://github.com/LoopKit/LoopKit.git
+	url = https://github.com/paddingtonil/LoopKit.git
 [submodule "CGMBLEKit"]
 	path = CGMBLEKit
 	url = https://github.com/LoopKit/CGMBLEKit.git
@@ -84,3 +84,7 @@
 	path = DanaKit
 	url = https://github.com/bastiaanv/DanaKit
 	branch = loop-dev
+[submodule "FoodFinder"]
+	path = FoodFinder
+	url = https://github.com/paddingtonil/FoodFinder.git
+	branch = main
